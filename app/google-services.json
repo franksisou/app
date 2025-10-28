@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "86185614645",
+    "project_id": "multiherramienta-iot",
+    "storage_bucket": "multiherramienta-iot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:86185614645:android:173e1ae9e04d002570007c",
+        "android_client_info": {
+          "package_name": "com.example.iot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqGwpBx3vkrr8VHYPcFI2IOp3ZrGhKlDY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
