@@ -15,7 +15,7 @@ class Autentificador {
         return try {
             val result = auth.createUserWithEmailAndPassword(email, password).await()
 
-            // Actualizar perfil con nombre
+
             val profileUpdates = UserProfileChangeRequest.Builder()
                 .setDisplayName(name)
                 .build()

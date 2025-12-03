@@ -1,7 +1,7 @@
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
-    id("com.google.gms.google-services")  //
+    id("com.google.gms.google-services")
 }
 
 android {
@@ -59,16 +59,13 @@ dependencies {
     implementation("androidx.compose.ui:ui-graphics")
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.compose.material3:material3")
+    implementation("androidx.compose.material:material-icons-extended")
     implementation("androidx.navigation:navigation-compose:2.7.5")
 
     // Firebase
-    // La BoM (Bill of Materials) para Firebase se asegura de que todas las librerías
-    // de Firebase que uses sean de versiones compatibles entre sí.
     implementation(platform("com.google.firebase:firebase-bom:32.7.0"))
-
-    // Dependencia para Firebase Authentication con extensiones de Kotlin (KTX)
     implementation("com.google.firebase:firebase-auth-ktx")
-
-    // Dependencia para Firebase Firestore con extensiones de Kotlin (KTX)
     implementation("com.google.firebase:firebase-firestore-ktx")
+    // Agregamos Realtime Database
+    implementation("com.google.firebase:firebase-database-ktx")
 }
